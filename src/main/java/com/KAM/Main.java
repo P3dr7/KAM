@@ -60,8 +60,7 @@ public class Main {
         Map<Usuario, Duration> tempoPorUsuario = gerenciador.calcularTempoPorUsuarioNaTarefa(tarefa1);
         tempoPorUsuario.forEach((usuario, duracao) -> {System.out.println("- " + usuario.getNome() + ": " + GerenciadorTarefas.formatarDuracao(duracao));});
 
-        // Para o tempo médio geral, vamos criar e concluir mais uma tarefa rapidamente
-        // para que o cálculo faça mais sentido.
+        // Tempo Médio Geral por Usuário (em todas as tarefas concluídas)
         System.out.println("\n... Simulando outra tarefa para o cálculo da média ...");
         Tarefa tarefa2 = gerenciador.criarTarefa("Enviar e-mail de follow-up", analistaB);
         Thread.sleep(500);

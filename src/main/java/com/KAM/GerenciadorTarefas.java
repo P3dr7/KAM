@@ -11,7 +11,7 @@ import java.util.stream.Collectors;
 
 public class GerenciadorTarefas {
 
-    // Usamos Mapas para encontrar usuários e tarefas por ID rapidamente.
+    // Mapas para encontrar usuários e tarefas por ID rapidamente.
     private final Map<String, Tarefa> tarefas;
     private final Map<String, Usuario> usuarios;
 

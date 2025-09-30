@@ -9,10 +9,9 @@ public class Tarefa {
     private String id;
     private String descricao;
     private LocalDateTime dataInicio;
-    private LocalDateTime dataFim; // Será preenchido ao concluir
+    private LocalDateTime dataFim; // Pode ser null se a tarefa não estiver concluída
     private String status;
 
-    // A MUDANÇA PRINCIPAL: Agora a lista guarda o registro completo
     private List<RegistroAtribuicao> historicoDeAtribuicoes;
 
     public Tarefa(String descricao, Usuario usuarioInicial) {
